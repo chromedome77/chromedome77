@@ -1,6 +1,16 @@
 ![chromedome77 • Linux tools and desktop apps](coast.svg)
 
-I build tools for Nautica OS and Linux. I also make software for drawing, photography and email. Here are two things you can try in a few minutes.
+## [Nautica Linux 2.0](https://github.com/chromedome77/Nautica-Linux-2.0) · My main project
+
+[![Nautica OS with a coastal survey in Editor beside a photograph of Earth in Preview, with a vertical letter Dock](https://raw.githubusercontent.com/chromedome77/Nautica-Linux-2.0/main/docs/tour/fieldwork.png)](https://github.com/chromedome77/Nautica-Linux-2.0)
+
+**A Swift desktop for Arch Linux and Wayland, in active development.** The active version is **Native 0.5.0-182.2**. Press F3 to browse your windows in 3D, or keep a disc player on the desktop and turn it with the mouse. It's experimental and tested on one machine so far.
+
+**[See the project](https://github.com/chromedome77/Nautica-Linux-2.0)** · [Desktop source](https://github.com/chromedome77/Nautica-Linux-2.0/tree/native-0.4) · [Build it on Arch](https://github.com/chromedome77/Nautica-Linux-2.0/blob/native-0.4/docs/Native-install.md#source-installation) · [Standalone apps](https://github.com/chromedome77/Nautica-Linux-2.0/tree/main/Apps)
+
+## Other projects
+
+I also make tools for the terminal and software for drawing, photography and email. The first two take a few minutes to try.
 
 ### [DRAW](https://github.com/chromedome77/DRAW) · In your browser
 
