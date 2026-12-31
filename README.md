@@ -6,6 +6,12 @@
 
 **A Swift desktop for Arch Linux and Wayland, in active development.** The active version is **Native 0.5.0-182.2**. Press F3 to browse your windows in 3D, or keep a disc player on the desktop and turn it with the mouse. It's experimental and tested on one machine so far.
 
+| Disc Deck | Cassette |
+| --- | --- |
+| [![A white 3D disc player turning on the desktop while its shadow moves](https://raw.githubusercontent.com/chromedome77/Nautica-Linux-2.0/main/docs/tour/player-in-motion.webp)](https://github.com/chromedome77/Nautica-Linux-2.0/tree/main/disc-deck) | [![A clear cassette winding its tape and turning over to side B](https://raw.githubusercontent.com/chromedome77/Nautica-Linux-2.0/main/disc-deck/Cassette/InMotion.webp)](https://github.com/chromedome77/Nautica-Linux-2.0/tree/main/disc-deck/Cassette) |
+
+*Two music players without a window. Turn them, move the light, and watch the tape wind.*
+
 **[See the project](https://github.com/chromedome77/Nautica-Linux-2.0)** · [Desktop source](https://github.com/chromedome77/Nautica-Linux-2.0/tree/native-0.4) · [Build it on Arch](https://github.com/chromedome77/Nautica-Linux-2.0/blob/native-0.4/docs/Native-install.md#source-installation) · [Standalone apps](https://github.com/chromedome77/Nautica-Linux-2.0/tree/main/Apps)
 
 ## Other projects
