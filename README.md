@@ -4,7 +4,7 @@
 
 [![Nautica OS with a coastal survey in Editor beside a photograph of Earth in Preview, with a vertical letter Dock](https://raw.githubusercontent.com/chromedome77/Nautica-Linux-2.0/main/docs/tour/fieldwork.png)](https://github.com/chromedome77/Nautica-Linux-2.0)
 
-**A Swift desktop for Arch Linux and Wayland, in active development.** The active version is **Native 0.5.0-182.2**. Press F3 to browse your windows in 3D, or keep a disc player on the desktop and turn it with the mouse. It's experimental and tested on one machine so far.
+**A Swift desktop for Arch Linux and Wayland, in active development.** The active version is **Native 0.5.0-183.2**. Press F3 to browse your windows in 3D, or keep a disc player on the desktop and turn it with the mouse. It's experimental and tested on one machine so far.
 
 | Disc Deck | Cassette |
 | --- | --- |
